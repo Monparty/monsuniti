@@ -1,27 +1,24 @@
-import { workExperienceData } from "../dataset";
+import content from "@/data/content.json";
+import BulletList from "./BulletList";
 
-export default function WorkExperience() {
+const { workExperience } = content;
+
+export default function WorkExperience({ lang }) {
     return (
-        <div className="nes-container with-title border-y-0! border-x-0! pb-0! px-0! lg:border-y-[4px]! lg:border-x-[4px]! lg:px-[2rem]! lg:pb-[2rem]!">
-            <p className="title">WORK EXPERIENCE</p>
+        <section className="nes-container with-title border-y-0! border-x-0! pb-0! px-0! lg:border-y-[4px]! lg:border-x-[4px]! lg:px-[2rem]! lg:pb-[2rem]!">
+            <h2 className="title">{workExperience.title[lang]}</h2>
             <div className="grid lg:grid-cols-2 gap-8 lg:gap-10">
-                {workExperienceData.map((item) => (
-                    <div className="nes-container with-title" key={item.name}>
-                        <p className="title">{item.name}</p>
+                {workExperience.jobs.map((job) => (
+                    <article key={job.company} className="nes-container with-title">
+                        <h3 className="title">{job.company}</h3>
                         <div className="mb-4 pl-2">
-                            <h2>{item.position}</h2>
-                            <h2 className="nes-text is-primary text-xs">{item.period}</h2>
+                            <p className="mb-2!">{job.position[lang]}</p>
+                            <p className="nes-text is-primary text-xs mb-2!">{job.period[lang]}</p>
                         </div>
-                        <div className="lists pl-3 lg:pl-10">
-                            <ul className="nes-list is-circle grid gap-4 leading-7">
-                                {item.details.map((detail, i) => (
-                                    <li key={i}>{detail}</li>
-                                ))}
-                            </ul>
-                        </div>
-                    </div>
+                        <BulletList items={job.details.map((detail) => detail[lang])} />
+                    </article>
                 ))}
             </div>
-        </div>
+        </section>
     );
 }

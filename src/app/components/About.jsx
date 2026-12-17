@@ -1,15 +1,16 @@
-import { aboutText } from "../dataset";
+import content from "@/data/content.json";
 
-export default function About() {
+const { about } = content;
+
+export default function About({ lang }) {
     return (
-        <div id="about">
-            <div className="nes-container with-title">
-                <p className="title">ABOUT ME</p>
-                <h2 className="text-xl">
-                    <span className="nes-text is-primary text-xl me-3">#</span>I am a Frontend Developer
-                </h2>
-                <p className="indent-10 leading-7">{aboutText}</p>
-            </div>
-        </div>
+        <section id="about" className="nes-container with-title">
+            <h2 className="title">{about.title[lang]}</h2>
+            <h3 className="text-xl">
+                <span className="nes-text is-primary text-xl me-3">#</span>
+                {about.heading[lang]}
+            </h3>
+            <p className="indent-10 leading-7">{about.text[lang]}</p>
+        </section>
     );
 }

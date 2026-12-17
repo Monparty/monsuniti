@@ -1,66 +1,68 @@
 "use client";
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
-import arrow from "../../../public/images/arrow.png";
-import { myProjectData } from "../dataset";
+import content from "@/data/content.json";
 import { useHorizontalScroll } from "../hooks/useHorizontalScroll";
+import ArrowButton from "./ArrowButton";
 import ProjectPopup from "./ProjectPopup";
 
-export default function Projects() {
+const { projects, ui } = content;
+
+export default function Projects({ lang }) {
     const { ref, scrollLeft, scrollRight } = useHorizontalScroll(200);
     const [activeProject, setActiveProject] = useState(null);
 
-    const openPopup = (project) => {
-        setActiveProject(project);
-        document.body.style.overflow = "hidden";
-    };
-
-    const closePopup = () => {
-        setActiveProject(null);
-        document.body.style.overflow = "auto";
-    };
-
     return (
         <>
-            <div className="nes-container with-title px-4! lg:px-[2rem]!">
-                <p className="title">MY PROJECTS</p>
+            <section className="nes-container with-title px-4! lg:px-[2rem]!">
+                <h2 className="title">{projects.title[lang]}</h2>
                 <div className="flex flex-col-reverse gap-6 lg:flex-col">
                     <div className="flex gap-4 justify-end">
-                        <button type="button" className="nes-btn w-auto" onClick={scrollLeft}>
-                            <Image src={arrow} alt="Scroll left" className="w-10 object-contain rotate-180" />
-                        </button>
-                        <button type="button" className="nes-btn w-auto" onClick={scrollRight}>
-                            <Image src={arrow} alt="Scroll right" className="w-10 object-contain" />
-                        </button>
+                        <ArrowButton direction="left" label={ui.scrollLeft[lang]} onClick={scrollLeft} />
+                        <ArrowButton direction="right" label={ui.scrollRight[lang]} onClick={scrollRight} />
                     </div>
                     <div
-                        className="w-full flex overflow-x-scroll gap-6 snap-x snap-mandatory pb-0 lg:pb-6 box-project"
                         ref={ref}
+                        className="w-full flex overflow-x-scroll gap-6 snap-x snap-mandatory pb-0 lg:pb-6 box-project"
                     >
-                        {myProjectData.map((project) => (
-                            <div
+                        {projects.items.map((project) => (
+                            <article
                                 key={project.title}
-                                className="nes-container with-title p-2! lg:p-[2rem]! is-centered lg:w-[26rem] grid gap-6 snap-center hover:scale-[98%]"
+                                className="nes-container with-title p-2! lg:p-[2rem]! is-centered lg:w-[26rem] grid! gap-6 snap-center hover:scale-[98%]"
                             >
-                                <Image src={project.mainImage} alt={project.title} className="w-full h-[10rem] object-cover" />
-                                <p className="text-xl text-start m-0!">{project.title}</p>
+                                <Image
+                                    src={project.images[0]}
+                                    alt={project.title}
+                                    width={640}
+                                    height={346}
+                                    className="w-full h-[10rem] object-cover"
+                                />
+                                <h3 className="text-xl text-start m-0!">{project.title}</h3>
                                 <div className="flex gap-4">
-                                    <Link href={project.url} target="_blank" rel={project.title}>
-                                        <button type="button" className="nes-btn w-full">
-                                            Website
-                                        </button>
-                                    </Link>
-                                    <button type="button" className="nes-btn w-full" onClick={() => openPopup(project)}>
-                                        Detail
+                                    <a
+                                        href={project.url}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="nes-btn w-full"
+                                    >
+                                        {projects.websiteButton[lang]}
+                                    </a>
+                                    <button
+                                        type="button"
+                                        className="nes-btn w-full"
+                                        onClick={() => setActiveProject(project)}
+                                    >
+                                        {projects.detailButton[lang]}
                                     </button>
                                 </div>
-                            </div>
+                            </article>
                         ))}
                     </div>
                 </div>
-            </div>
-            {activeProject && <ProjectPopup project={activeProject} onClose={closePopup} />}
+            </section>
+            {activeProject && (
+                <ProjectPopup project={activeProject} lang={lang} onClose={() => setActiveProject(null)} />
+            )}
         </>
     );
 }

@@ -1,0 +1,429 @@
+{
+    "languages": ["en", "th"],
+
+    "meta": {
+        "title": { "en": "Suniti Portfolio", "th": "สุนิติ สุคนธประพันธ์" },
+        "description": {
+            "en": "My portfolio Mr.Suniti Sukontaprapun",
+            "th": "พอร์ตโฟลิโอของ สุนิติ สุคนธประพันธ์"
+        }
+    },
+
+    "ui": {
+        "switchLanguage": { "en": "Switch to Thai", "th": "เปลี่ยนเป็นภาษาอังกฤษ" },
+        "scrollLeft": { "en": "Scroll left", "th": "เลื่อนไปทางซ้าย" },
+        "scrollRight": { "en": "Scroll right", "th": "เลื่อนไปทางขวา" },
+        "close": { "en": "Close", "th": "ปิด" },
+        "closeImage": { "en": "Close enlarged image", "th": "ปิดภาพขยาย" },
+        "screenshot": { "en": "screenshot", "th": "ภาพหน้าจอ" },
+        "expand": { "en": "Expand", "th": "ขยาย" }
+    },
+
+    "hero": {
+        "greeting": { "en": "Hi I'm Mon", "th": "สวัสดี เราชื่อ หม่อน" },
+        "photo": "/images/me.png",
+        "photoAlt": { "en": "Suniti Sukontaprapun", "th": "สุนิติ สุคนธประพันธ์" },
+        "photo8bit": "/images/me8bit.png",
+        "photo8bitAlt": {
+            "en": "Suniti Sukontaprapun in 8-bit style",
+            "th": "สุนิติ สุคนธประพันธ์ ในสไตล์ภาพ 8-bit"
+        },
+        "cvFile": "/documents/Suniti-Sukontaprapun-Resume-Eng.pdf",
+        "cvButton": { "en": "Download my CV", "th": "ดาวน์โหลด CV" }
+    },
+
+    "about": {
+        "title": { "en": "ABOUT ME", "th": "แนะนำตัว" },
+        "heading": { "en": "I am a Full-Stack Developer", "th": "Full-Stack Developer" },
+        "text": {
+            "en": "Full-Stack Developer with 3+ years of experience in developing scalable Web Applications, specializing in both Frontend and Backend development. Proficient in React, Next.js, Node.js, PHP, Laravel, and .NET (C#), with experience in RESTful API development, Database Management, and Performance Optimization. Skilled in building responsive, user-friendly applications and leveraging AI Tools to streamline development workflows and deliver efficient, business-driven solutions.",
+            "th": "Full-Stack Developer ประสบการณ์กว่า 3 ปีในการพัฒนา Web Application ที่รองรับการขยายตัว เชี่ยวชาญทั้งงาน Frontend และ Backend ใช้งาน React, Next.js, Node.js, PHP, Laravel และ .NET (C#) ได้คล่อง มีประสบการณ์พัฒนา RESTful API จัดการฐานข้อมูล และปรับปรุงประสิทธิภาพระบบ ถนัดสร้างแอปพลิเคชันแบบ Responsive ที่ใช้งานง่าย และนำเครื่องมือ AI มาช่วยให้การพัฒนาเร็วขึ้น เพื่อส่งมอบงานที่มีประสิทธิภาพและตอบโจทย์ธุรกิจ"
+        }
+    },
+
+    "profile": {
+        "title": { "en": "PROFILE", "th": "ข้อมูลส่วนตัว" },
+        "items": [
+            {
+                "label": { "en": "Name", "th": "ชื่อ" },
+                "value": { "en": "Suniti Sukontaprapun", "th": "Suniti Sukontaprapun" }
+            },
+            {
+                "label": { "en": "Nickname", "th": "ชื่อเล่น" },
+                "value": { "en": "Mon", "th": "Mon" }
+            },
+            {
+                "label": { "en": "Birthdate", "th": "วันเกิด" },
+                "value": { "en": "April 23, 2002", "th": "23 เมษายน 2545" }
+            },
+            {
+                "label": { "en": "Nationality", "th": "สัญชาติ" },
+                "value": { "en": "Thai", "th": "ไทย" }
+            }
+        ]
+    },
+
+    "education": {
+        "title": { "en": "EDUCATION", "th": "การศึกษา" },
+        "items": [
+            {
+                "label": { "en": "University", "th": "มหาวิทยาลัย" },
+                "value": {
+                    "en": "Rajamangala University of Technology Suvarnabhumi",
+                    "th": "มหาวิทยาลัยเทคโนโลยีราชมงคลสุวรรณภูมิ"
+                }
+            },
+            {
+                "label": { "en": "Degree", "th": "ระดับ" },
+                "value": { "en": "Bachelor", "th": "ปริญญาตรี" }
+            },
+            {
+                "label": { "en": "Group", "th": "คณะ" },
+                "value": {
+                    "en": "Business and Information Technology",
+                    "th": "บริหารธุรกิจและเทคโนโลยีสารสนเทศ"
+                }
+            },
+            {
+                "label": { "en": "Branch", "th": "สาขา" },
+                "value": {
+                    "en": "Information systems and digital innovation",
+                    "th": "ระบบสารสนเทศและนวัตกรรมดิจิทัล"
+                }
+            },
+            {
+                "label": { "en": "Graduation", "th": "ปีที่จบ" },
+                "value": { "en": "2024", "th": "2567" }
+            },
+            {
+                "label": { "en": "GPA", "th": "เกรดเฉลี่ย" },
+                "value": { "en": "3.18", "th": "3.18" }
+            }
+        ]
+    },
+
+    "workExperience": {
+        "title": { "en": "WORK EXPERIENCE", "th": "ประสบการณ์ทำงาน" },
+        "jobs": [
+            {
+                "company": "Sense Info Tech Co., Ltd.",
+                "position": {
+                    "en": "Full-Stack Developer (Tech: React, Next.js)",
+                    "th": "Full-Stack Developer (Tech: React, Next.js)"
+                },
+                "period": { "en": "Sep 2025 — Present", "th": "ก.ย. 2568 — ปัจจุบัน" },
+                "details": [
+                    {
+                        "en": "Designed and integrated RESTful APIs for enterprise-level systems.",
+                        "th": "ออกแบบและเชื่อมต่อ RESTful API สำหรับระบบระดับองค์กร"
+                    },
+                    {
+                        "en": "Managed complex forms using React Hook Form and Yup validation.",
+                        "th": "จัดการฟอร์มที่ซับซ้อนด้วย React Hook Form และตรวจสอบข้อมูลด้วย Yup"
+                    },
+                    {
+                        "en": "Refactored codebase to reduce technical debt and improve maintainability.",
+                        "th": "Refactor โค้ดเพื่อลด technical debt และให้ดูแลต่อได้ง่ายขึ้น"
+                    },
+                    {
+                        "en": "Collaborated on requirement analysis and sprint planning with the team.",
+                        "th": "ร่วมวิเคราะห์ requirement และวางแผน sprint กับทีม"
+                    },
+                    {
+                        "en": "Debugged and resolved production issues to ensure system stability.",
+                        "th": "ตรวจหาและแก้ปัญหาบน production เพื่อให้ระบบเสถียร"
+                    },
+                    {
+                        "en": "Managed deployment and release cycles.",
+                        "th": "ดูแลการ deploy และรอบการ release"
+                    }
+                ]
+            },
+            {
+                "company": "One Digital Network Co., Ltd.",
+                "position": {
+                    "en": "Developer — checkraka.com (Tech: PHP, Laravel)",
+                    "th": "Developer — checkraka.com (Tech: PHP, Laravel)"
+                },
+                "period": { "en": "Mar 2025 — Aug 2025", "th": "มี.ค. 2568 — ส.ค. 2568" },
+                "details": [
+                    {
+                        "en": "Built new features on checkraka.com using Laravel.",
+                        "th": "พัฒนาฟีเจอร์ใหม่บน checkraka.com ด้วย Laravel"
+                    },
+                    {
+                        "en": "Designed responsive layouts compatible with all device types.",
+                        "th": "ออกแบบเลย์เอาต์แบบ Responsive ให้ใช้งานได้ทุกอุปกรณ์"
+                    },
+                    {
+                        "en": "Fixed production bugs and conducted cross-browser compatibility testing.",
+                        "th": "แก้บั๊กบน production และทดสอบการแสดงผลข้ามเบราว์เซอร์"
+                    },
+                    {
+                        "en": "Refactored code to reduce complexity and improve maintainability.",
+                        "th": "Refactor โค้ดให้ซับซ้อนน้อยลงและดูแลต่อได้ง่ายขึ้น"
+                    },
+                    {
+                        "en": "Optimized on-page SEO to improve search engine rankings.",
+                        "th": "ปรับ On-page SEO เพื่อเพิ่มอันดับบนเครื่องมือค้นหา"
+                    }
+                ]
+            },
+            {
+                "company": "EMR Soft Co., Ltd.",
+                "position": {
+                    "en": "UI/UX Designer & Frontend Developer (Tech: HTML, CSS, JS, PHP)",
+                    "th": "UI/UX Designer & Frontend Developer (Tech: HTML, CSS, JS, PHP)"
+                },
+                "period": { "en": "Feb 2023 — Sep 2024", "th": "ก.พ. 2566 — ก.ย. 2567" },
+                "details": [
+                    {
+                        "en": "Designed and developed frontend user interfaces using HTML, CSS, JS.",
+                        "th": "ออกแบบและพัฒนาหน้าจอผู้ใช้ด้วย HTML, CSS, JS"
+                    },
+                    {
+                        "en": "Created prototypes and wireframes in Figma for stakeholder presentations.",
+                        "th": "ทำ Prototype และ Wireframe ใน Figma เพื่อนำเสนอผู้เกี่ยวข้อง"
+                    },
+                    {
+                        "en": "Analyzed and gathered requirements from end users.",
+                        "th": "เก็บและวิเคราะห์ requirement จากผู้ใช้งานจริง"
+                    },
+                    {
+                        "en": "Tested cross-browser compatibility and resolved UI issues.",
+                        "th": "ทดสอบการแสดงผลข้ามเบราว์เซอร์และแก้ปัญหา UI"
+                    },
+                    {
+                        "en": "Maintained the system post-deployment and resolved usage issues.",
+                        "th": "ดูแลระบบหลังขึ้นใช้งานจริงและแก้ปัญหาการใช้งาน"
+                    }
+                ]
+            },
+            {
+                "company": "EMWORK GROUP CO.,LTD.",
+                "position": { "en": "Intern (Tech: HTML, CSS)", "th": "นักศึกษาฝึกงาน (Tech: HTML, CSS)" },
+                "period": { "en": "Jun 2022 — Jan 2023", "th": "มิ.ย. 2565 — ม.ค. 2566" },
+                "details": [
+                    {
+                        "en": "Conducted unit/integration testing and reported bugs to developers.",
+                        "th": "ทำ Unit/Integration Testing และรายงานบั๊กให้ทีมพัฒนา"
+                    },
+                    {
+                        "en": "Analyzed data and built reporting dashboards using Power BI.",
+                        "th": "วิเคราะห์ข้อมูลและสร้าง Dashboard รายงานด้วย Power BI"
+                    },
+                    {
+                        "en": "Delivered on-site user training for system adoption.",
+                        "th": "อบรมการใช้งานระบบให้ผู้ใช้ ณ หน้างาน"
+                    },
+                    {
+                        "en": "Edited training videos and produced user manuals.",
+                        "th": "ตัดต่อวิดีโอสอนการใช้งานและจัดทำคู่มือผู้ใช้"
+                    },
+                    {
+                        "en": "Supported documentation and general assigned tasks.",
+                        "th": "ช่วยจัดทำเอกสารและงานอื่นที่ได้รับมอบหมาย"
+                    }
+                ]
+            }
+        ]
+    },
+
+    "techStack": {
+        "title": { "en": "MY TECH STACK", "th": "ทักษะและเครื่องมือ" },
+        "intro": {
+            "en": "I'm no pro, but I know these languages exceptionally well, which I am currently learning. I also have extensive experience in business management as well as team-work and leadership. My creativity is what puts me a cut above everyone else at my skill level, as well as how quickly I can learn new skills on the go!",
+            "th": "ยังไม่ถึงขั้นมือโปร แต่รู้จักภาษาและเครื่องมือเหล่านี้เป็นอย่างดี และยังเรียนรู้เพิ่มอยู่เสมอ นอกจากนี้ยังมีประสบการณ์ด้านการบริหารงาน การทำงานเป็นทีม และการเป็นผู้นำ จุดเด่นคือความคิดสร้างสรรค์ และความเร็วในการเรียนรู้ทักษะใหม่ระหว่างทำงานจริง!"
+        },
+        "groups": [
+            {
+                "title": { "en": "Frontend Skills", "th": "Frontend" },
+                "skills": [
+                    { "name": "React", "logo": "/images/reactLogo.png" },
+                    { "name": "Next.js", "logo": "/images/nextLogo.png" },
+                    { "name": "React Native", "logo": "/images/reactLogo.png" },
+                    { "name": "TailwindCSS", "logo": "/images/tailwindLogo.png" },
+                    { "name": "Bootstrap", "logo": "/images/bootstrapLogo.png" },
+                    { "name": "SCSS", "logo": "/images/scssLogo.png" },
+                    { "name": "Material UI", "logo": "/images/muiLogo.png" },
+                    { "name": "Ant Design", "logo": "/images/antdLogo.png" },
+                    { "name": "PrimeReact", "logo": "/images/reactLogo.png" }
+                ]
+            },
+            {
+                "title": { "en": "Programming", "th": "ภาษาโปรแกรม" },
+                "skills": [
+                    { "name": "HTML", "logo": "/images/htmlLogo.png" },
+                    { "name": "CSS", "logo": "/images/cssLogo.png" },
+                    { "name": "JS", "logo": "/images/jsLogo.png" },
+                    { "name": "PHP", "logo": "/images/phpLogo.png" },
+                    { "name": "SQL", "logo": "/images/sqlLogo.png" }
+                ]
+            },
+            {
+                "title": { "en": "Backend", "th": "Backend" },
+                "skills": [
+                    { "name": "Laravel", "logo": "/images/laravelLogo.png" },
+                    { "name": "REST API", "logo": "/images/apiLogo.png" },
+                    { "name": "Supabase", "logo": "/images/supabaseLogo.png" },
+                    { "name": "Drizzle ORM", "logo": "/images/drizzleLogo.png" },
+                    { "name": "C#", "logo": "/images/csharpLogo.png" }
+                ]
+            },
+            {
+                "title": { "en": "Tools", "th": "เครื่องมือ" },
+                "skills": [
+                    { "name": "MySQL/PostgreSQL", "logo": "/images/mysqlLogo.png" },
+                    { "name": "Git", "logo": "/images/gitLogo.png" },
+                    { "name": "GitHub", "logo": "/images/githubLogo.png" },
+                    { "name": "Docker", "logo": "/images/dockerLogo.png" },
+                    { "name": "Vercel", "logo": "/images/vercelLogo.png" },
+                    { "name": "Figma", "logo": "/images/figmaLogo.png" },
+                    { "name": "Playwright", "logo": "/images/playwrightLogo.png" }
+                ]
+            },
+            {
+                "title": { "en": "Libraries", "th": "ไลบรารี" },
+                "skills": [
+                    { "name": "React Hook Form", "logo": "/images/rhfLogo.png" },
+                    { "name": "Yup", "logo": "/images/yupLogo.png" },
+                    { "name": "Redux", "logo": "/images/reactLogo.png" },
+                    { "name": "jQuery", "logo": "/images/jqueryLogo.png" },
+                    { "name": "GSAP", "logo": "/images/gsapLogo.png" },
+                    { "name": "Axios", "logo": "/images/reactLogo.png" },
+                    { "name": ".NET Framework", "logo": "/images/dotnetLogo.png" }
+                ]
+            },
+            {
+                "title": { "en": "AI Tools", "th": "เครื่องมือ AI" },
+                "skills": [
+                    { "name": "Claude Code", "logo": "/images/claudeLogo.png" },
+                    { "name": "Cursor", "logo": "/images/aiLogo.png" },
+                    { "name": "ChatGPT", "logo": "/images/aiLogo.png" },
+                    { "name": "Google Stitch", "logo": "/images/aiLogo.png" },
+                    { "name": "Prompt Engineering", "logo": "/images/aiLogo.png" }
+                ]
+            }
+        ]
+    },
+
+    "projects": {
+        "title": { "en": "MY PROJECTS", "th": "ผลงาน" },
+        "websiteButton": { "en": "Website", "th": "เว็บไซต์" },
+        "detailButton": { "en": "Detail", "th": "รายละเอียด" },
+        "items": [
+            {
+                "title": "Afferprice",
+                "url": "https://afferprice.com/",
+                "tech": "Next.js, Supabase",
+                "images": [
+                    "/projectImages/afp1.png",
+                    "/projectImages/afp2.png",
+                    "/projectImages/afp3.png",
+                    "/projectImages/afp4.png",
+                    "/projectImages/afp5.png",
+                    "/projectImages/afp6.png"
+                ],
+                "summary": {
+                    "en": "Afferprice (afferprice.com) is an online auction platform based in Thailand, specializing in high-value collectibles and luxury items.",
+                    "th": "Afferprice (afferprice.com) เป็นแพลตฟอร์มประมูลออนไลน์ในประเทศไทย เน้นสินค้าสะสมมูลค่าสูงและสินค้าหรู"
+                },
+                "features": [
+                    {
+                        "en": "Main Categories: Trading cards (One Piece, Pokémon), luxury watches, Thai amulets, Art Toys (Bearbrick), and fine jewelry.",
+                        "th": "หมวดหลัก: การ์ดสะสม (One Piece, Pokémon), นาฬิกาหรู, พระเครื่อง, Art Toy (Bearbrick) และเครื่องประดับ"
+                    },
+                    {
+                        "en": "Real-time Auctions: Features live countdowns and an Auto-bid system.",
+                        "th": "ประมูลแบบเรียลไทม์: มีนับถอยหลังสดและระบบ Auto-bid"
+                    },
+                    {
+                        "en": "Buyer Protection: Includes transit insurance and a 7-day return policy.",
+                        "th": "คุ้มครองผู้ซื้อ: มีประกันระหว่างขนส่งและรับคืนสินค้าภายใน 7 วัน"
+                    },
+                    {
+                        "en": "Seller Fees: 8% commission on successful sales only; complimentary product photography and listing services are provided.",
+                        "th": "ค่าธรรมเนียมผู้ขาย: คิดค่าคอมมิชชัน 8% เฉพาะเมื่อขายได้ พร้อมบริการถ่ายรูปและลงประกาศสินค้าให้ฟรี"
+                    }
+                ],
+                "note": {
+                    "en": "Technical Note: The platform currently appears to be in its development or beta stage. The live site contains developer notes (Dev Todo List) outlining ongoing work for features like live countdowns, payment gateway integration, KYC verification, and dark mode. Current listings likely consist of mockup data for layout demonstration.",
+                    "th": "หมายเหตุทางเทคนิค: แพลตฟอร์มยังอยู่ในช่วงพัฒนาหรือเบต้า บนเว็บจริงมีบันทึกของนักพัฒนา (Dev Todo List) ระบุงานที่กำลังทำ เช่น นับถอยหลังสด เชื่อมต่อ Payment Gateway ยืนยันตัวตน KYC และโหมดมืด รายการสินค้าตอนนี้น่าจะเป็นข้อมูลจำลองเพื่อแสดงเลย์เอาต์"
+                }
+            },
+            {
+                "title": "Painganwad",
+                "url": "https://painganwad.com/",
+                "tech": "Next.js, Supabase",
+                "images": [
+                    "/projectImages/pnw1.png",
+                    "/projectImages/pnw2.png",
+                    "/projectImages/pnw3.png",
+                    "/projectImages/pnw4.png",
+                    "/projectImages/pnw5.png",
+                    "/projectImages/pnw6.png"
+                ],
+                "summary": {
+                    "en": "Painganwad (painganwad.com) is a digital platform and directory dedicated to tracking temple fairs (Ngan Wat), annual festivals, and Buddhist merit-making events across Thailand. The name is a clever Thai wordplay combining \"Go to a temple fair\" (ไปงานวัด) with a creative artistic tone.",
+                    "th": "Painganwad (painganwad.com) เป็นแพลตฟอร์มรวบรวมงานวัด เทศกาลประจำปี และงานบุญทั่วประเทศไทย ชื่อเว็บเล่นคำมาจาก \"ไปงานวัด\" ผสมกับโทนที่สร้างสรรค์"
+                },
+                "features": [
+                    {
+                        "en": "Location-Based Search: Quickly discover ongoing or upcoming temple fairs and weekend temple markets near your current location.",
+                        "th": "ค้นหาตามตำแหน่ง: หางานวัดหรือตลาดนัดวัดช่วงสุดสัปดาห์ที่กำลังจัดหรือใกล้จะจัดใกล้ตัวได้อย่างรวดเร็ว"
+                    },
+                    {
+                        "en": "Event Calendar: Comprehensive listings for major annual festivals, including Robe-Offering ceremonies (Kathin), Loy Krathong, and local temple celebrations, complete with exact dates, operating hours, and location maps.",
+                        "th": "ปฏิทินงาน: รวมเทศกาลประจำปี เช่น งานทอดกฐิน ลอยกระทง และงานฉลองของวัดในท้องถิ่น พร้อมวันที่ เวลา และแผนที่"
+                    },
+                    {
+                        "en": "User-Generated Content: Anyone, including locals and temple committees, can register and list new temple events for free to help promote community tourism.",
+                        "th": "ผู้ใช้ร่วมเพิ่มข้อมูล: ทุกคนรวมถึงคนในพื้นที่และกรรมการวัด สมัครและลงประกาศงานวัดได้ฟรี เพื่อช่วยโปรโมตการท่องเที่ยวชุมชน"
+                    },
+                    {
+                        "en": "Personalized Planning: Features a \"Save to Favorites\" option to bookmark upcoming festivals for travel planning.",
+                        "th": "วางแผนส่วนตัว: กด \"บันทึกเป็นรายการโปรด\" เพื่อเก็บเทศกาลที่สนใจไว้วางแผนเดินทาง"
+                    }
+                ]
+            },
+            {
+                "title": "muffydesign",
+                "url": "https://muffydesign.vercel.app/",
+                "tech": "Next.js",
+                "images": [
+                    "/projectImages/mfd1.png",
+                    "/projectImages/mfd2.png",
+                    "/projectImages/mfd3.png",
+                    "/projectImages/mfd4.png",
+                    "/projectImages/mfd5.png",
+                    "/projectImages/mfd6.png"
+                ],
+                "summary": {
+                    "en": "Muffy Design is a creative landing page that showcases professional web design and print media services. It highlights the studio's portfolio, design expertise, and creative solutions for businesses. The website is designed to help potential clients explore services and build trust through visual presentation. Its primary goal is to encourage visitors to get in touch for website and graphic design projects.",
+                    "th": "Muffy Design เป็นแลนดิ้งเพจสายครีเอทีฟที่นำเสนอบริการออกแบบเว็บไซต์และสื่อสิ่งพิมพ์ แสดงผลงาน ความเชี่ยวชาญด้านการออกแบบ และแนวทางสร้างสรรค์สำหรับธุรกิจ ออกแบบมาเพื่อให้ลูกค้าที่สนใจได้ดูบริการและเกิดความเชื่อมั่นผ่านงานภาพ เป้าหมายหลักคือชวนให้ผู้เข้าชมติดต่อเข้ามาทำงานออกแบบเว็บไซต์และกราฟิก"
+                }
+            }
+        ]
+    },
+
+    "contact": {
+        "title": { "en": "MY CONTACT", "th": "ช่องทางติดต่อ" },
+        "email": "sukontaprapun@gmail.com",
+        "copyEmail": { "en": "Copy email address", "th": "คัดลอกอีเมล" },
+        "copied": { "en": "Copied!", "th": "คัดลอกแล้ว!" },
+        "socials": [
+            { "icon": "github", "label": "GitHub", "href": "https://github.com/Monparty" },
+            {
+                "icon": "linkedin",
+                "label": "LinkedIn",
+                "href": "https://www.linkedin.com/in/suniti-sukontaprapun-a4975b347/"
+            },
+            { "icon": "facebook", "label": "Facebook", "href": "https://web.facebook.com/mon.monza.5855" },
+            { "icon": "instagram", "label": "Instagram", "href": "https://www.instagram.com/monsuniti/" }
+        ],
+        "message": {
+            "en": "If you are a potential client or employer then please feel free to contact me any time! Just make sure to include your name, your companies name, and what you're interested in. Thank you!!",
+            "th": "หากคุณเป็นลูกค้าหรือผู้ว่าจ้างที่สนใจ ติดต่อมาได้ตลอดเลย! รบกวนแจ้งชื่อ ชื่อบริษัท และเรื่องที่สนใจมาด้วย ขอบคุณมาก!!"
+        }
+    }
+}

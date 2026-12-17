@@ -1,63 +1,61 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * nes.css is not inside a CSS layer, so its rules beat Tailwind utilities
+ * (for example its `section { display: block }` beats `flex`).
+ * When a utility must win over nes.css, add `!` to it: `flex!`, `mb-0!`.
+ */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/*
+ * Pixel font for English; Thai letters fall back to the Thai font (both set up in layout.jsx).
+ * font-size-adjust scales the Thai font up to the pixel font's letter height,
+ * otherwise Thai looks much smaller than the English words next to it.
+ */
+html,
+body {
+    font-family: var(--font-press-start), var(--font-thai), sans-serif;
+    font-size-adjust: cap-height from-font;
 }
 
 a {
-  text-decoration: none !important;
+    text-decoration: none !important;
 }
 
-.font-shadow {
-  text-shadow: 0 8px #000000;
-  margin: 0;
-}
-
-.dot-shadow {
-  text-shadow: 0 8px #000000;
-  box-shadow: 3px 3px #000000;
-}
-
+/* Hide the scrollbar on the horizontal image rows (they have arrow buttons instead). */
 .box-project::-webkit-scrollbar {
-  display: none;
+    display: none;
 }
 
-button:hover {
-  scale: 106%;
+button:hover,
+a.nes-btn:hover {
+    scale: 106%;
 }
 
+/* Enlarged project screenshot */
 @keyframes lightbox-fade {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
 }
 
 @keyframes lightbox-zoom {
-  from {
-    opacity: 0;
-    transform: scale(0.85);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 .lightbox-overlay {
-  animation: lightbox-fade 0.25s ease-out;
+    animation: lightbox-fade 0.25s ease-out;
 }
 
 .lightbox-image {
-  animation: lightbox-zoom 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    animation: lightbox-zoom 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
