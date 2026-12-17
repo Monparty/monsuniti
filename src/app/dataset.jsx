@@ -56,7 +56,7 @@ export const personalInfo = {
 };
 
 export const aboutText =
-    "Senior Frontend Developer (React & Next.js) with 3 years of experience specializing in large-scale Web Application development with a focus on Performance Optimization and Responsive Design. Proficient in complex State Management and RESTful API integration. Leverages AI Tools to streamline the development process and deliver fast, business-driven User Experiences effectively.";
+    "Full-Stack Developer with 3+ years of experience in developing scalable Web Applications, specializing in both Frontend and Backend development. Proficient in React, Next.js, Node.js, PHP, Laravel, and .NET (C#), with experience in RESTful API development, Database Management, and Performance Optimization. Skilled in building responsive, user-friendly applications and leveraging AI Tools to streamline development workflows and deliver efficient, business-driven solutions.";
 
 export const profileData = [
     { label: "Name", value: "Suniti Sukontaprapun" },
@@ -92,7 +92,7 @@ export const contactData = {
 export const workExperienceData = [
     {
         name: "Sense Info Tech Co., Ltd.",
-        position: "Frontend Developer  (Tech: React, Next.js)",
+        position: "Full-Stack Developer (Tech: React, Next.js)",
         period: "Sep 2025 — Present",
         details: [
             "Designed and integrated RESTful APIs for enterprise-level systems.",
@@ -105,7 +105,7 @@ export const workExperienceData = [
     },
     {
         name: "One Digital Network Co., Ltd.",
-        position: "Developer — checkraka.com  (Tech: PHP, Laravel)",
+        position: "Developer — checkraka.com (Tech: PHP, Laravel)",
         period: "Mar 2025 — Aug 2025",
         details: [
             "Built new features on checkraka.com using Laravel.",
@@ -117,7 +117,7 @@ export const workExperienceData = [
     },
     {
         name: "EMR Soft Co., Ltd.",
-        position: "UI/UX Designer & Frontend Developer  (Tech: HTML, CSS, JS, PHP)",
+        position: "UI/UX Designer & Frontend Developer (Tech: HTML, CSS, JS, PHP)",
         period: "Feb 2023 — Sep 2024",
         details: [
             "Designed and developed frontend user interfaces using HTML, CSS, JS.",
@@ -129,7 +129,7 @@ export const workExperienceData = [
     },
     {
         name: "EMWORK GROUP CO.,LTD.",
-        position: "Intern  (Tech: HTML, CSS)",
+        position: "Intern (Tech: HTML, CSS)",
         period: "Jun 2022 — Jan 2023",
         details: [
             "Conducted unit/integration testing and reported bugs to developers.",
