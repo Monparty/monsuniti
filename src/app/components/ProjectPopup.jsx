@@ -64,11 +64,13 @@ export default function ProjectPopup({ project, lang, onClose }) {
                 role="dialog"
                 aria-modal="true"
                 aria-labelledby={titleId}
-                className="popup-panel mx-auto px-4! lg:px-[2rem]! lg:w-1/2 fixed inset-x-0 top-8 lg:top-12 z-20"
+                className="popup-panel mx-auto px-4! lg:px-[2rem]! lg:w-1/2 fixed inset-x-0 top-8 lg:top-12 z-20 flex! flex-col max-h-[calc(100dvh-4rem)] lg:max-h-[calc(100dvh-6rem)]"
             >
-                <div className="nes-container with-title bg-white relative px-4! lg:px-[2rem]!">
-                    <div className="nes-container with-title">
-                        <h2 id={titleId} className="title">
+                {/* The popup never grows taller than the screen: these boxes are flex columns
+                    that can shrink (min-h-0), so the description box is what gets shorter. */}
+                <div className="nes-container with-title bg-white relative px-4! lg:px-[2rem]! flex flex-col min-h-0">
+                    <div className="nes-container with-title flex flex-col min-h-0">
+                        <h2 id={titleId} className="title self-start">
                             {project.title}
                         </h2>
 
@@ -104,18 +106,18 @@ export default function ProjectPopup({ project, lang, onClose }) {
                             </div>
                         </div>
 
-                        <div className="max-h-[50dvh] overflow-y-scroll text-sm">
+                        <div className="min-h-0 max-h-[50dvh] overflow-y-scroll text-sm">
                             <div className="nes-text is-primary mb-4!">Tech: {project.tech}</div>
-                            <div className={`mb-5! pb-5! leading-7 ${project.features ? "border-b-4" : ""}`}>
+                            <p className={`mb-5! pb-5! leading-7 ${project.features ? "border-b-4" : ""}`}>
                                 {project.summary[lang]}
-                            </div>
+                            </p>
                             {project.features && (
                                 <BulletList
                                     items={project.features.map((feature) => feature[lang])}
                                     className="mb-0!"
                                 />
                             )}
-                            {project.note && <div className="mt-5 pt-5 border-t-4 leading-7">{project.note[lang]}</div>}
+                            {project.note && <p className="mt-5 pt-5 border-t-4 leading-7 mb-0!">{project.note[lang]}</p>}
                         </div>
                         <div className="flex! lg:hidden! justify-end gap-3 pt-4">
                             <ArrowButton direction="left" label={ui.scrollLeft[lang]} onClick={scrollLeft} />

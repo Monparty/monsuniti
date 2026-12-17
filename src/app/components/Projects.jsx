@@ -25,10 +25,12 @@ export default function Projects({ lang }) {
                         ref={ref}
                         className="w-full flex overflow-x-scroll gap-6 snap-x snap-mandatory pb-0 lg:pb-6 box-project"
                     >
+                        {/* On phones each card is as wide as the row (one card per swipe) and its
+                            two buttons wrap onto two lines when they don't fit side by side. */}
                         {projects.items.map((project) => (
                             <article
                                 key={project.title}
-                                className="nes-container with-title p-2! lg:p-[2rem]! is-centered lg:w-[26rem] grid! gap-6 snap-center hover:scale-[98%]"
+                                className="nes-container with-title p-2! lg:p-[2rem]! is-centered max-lg:w-full max-lg:shrink-0 lg:w-[26rem] grid! gap-6 snap-center hover:scale-[98%]"
                             >
                                 <Image
                                     src={project.images[0]}
@@ -38,18 +40,18 @@ export default function Projects({ lang }) {
                                     className="w-full h-[10rem] object-cover"
                                 />
                                 <h3 className="text-xl text-start m-0!">{project.title}</h3>
-                                <div className="flex gap-4">
+                                <div className="flex max-lg:flex-wrap gap-4">
                                     <a
                                         href={project.url}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="nes-btn w-full"
+                                        className="nes-btn flex-1"
                                     >
                                         {projects.websiteButton[lang]}
                                     </a>
                                     <button
                                         type="button"
-                                        className="nes-btn w-full"
+                                        className="nes-btn flex-1"
                                         onClick={() => setActiveProject(project)}
                                     >
                                         {projects.detailButton[lang]}

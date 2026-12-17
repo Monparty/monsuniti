@@ -17,6 +17,9 @@ Portfolio ส่วนตัวของ Suniti "Mon" Sukontaprapun เป็น
   (`npm run lint` จะถามให้ตั้งค่า ESLint ก่อน)
 - `npm run start`: รัน production build
 - warning "multiple lockfiles" ตอน dev/build มาจาก `package-lock.json` ในโฟลเดอร์แม่ (`../`) ไม่กระทบการทำงาน
+- อย่ารัน `npm run build` ระหว่างที่ `npm run dev` ยังรันอยู่ เพราะทั้งสองใช้โฟลเดอร์ `.next` ร่วมกัน dev server จะพังและตอบ 500
+- บน Windows ถ้าเปิด dev server จาก path ที่ drive เป็นตัวเล็ก (`c:\...`) อาจเจอ error "Could not find the module ... in the React Client Manifest"
+  ให้เปิดจาก `C:\...` แทน
 
 ## Architecture
 
@@ -71,6 +74,17 @@ section ที่ไม่มี state หรือ animation เป็น serve
 - ฟอนต์: Press Start 2P (ไม่มีตัวอักษรไทย) และใช้ Chakra Petch (subset thai) เป็น fallback ของตัวไทย
   `font-size-adjust: cap-height from-font` ใน `globals.css` ช่วยขยายตัวไทยให้สูงเท่าตัว pixel
 - กล่องข้อความ "Copied!" ใน Contact จะบังหัวข้อ section แวบหนึ่ง ซึ่งเป็นแบบที่ตั้งใจไว้
+
+### Mobile: จุดที่เคยล้นจอ (ทดสอบที่ความกว้าง 320, 360 และ 375px)
+
+- ในฟอนต์ pixel ขนาด 16px คำยาวอย่าง "maintainability." กว้าง 256px ซึ่งกว้างกว่าพื้นที่ข้อความบนมือถือ
+  `globals.css` จึงตั้ง `overflow-wrap: anywhere` ให้ `p` และ `li` และเปิดการตัดคำด้วยขีด (`hyphens: auto`) เฉพาะจอที่แคบกว่า 48rem
+  ห้ามตั้ง rule นี้ให้ทั้งหน้า เพราะการ์ด Projects ที่อยู่ในแถวเลื่อนแนวนอนจะหดจนบีบ
+  ข้อความยาวที่อยู่ใน `div` จะไม่ได้ rule นี้ ควรใช้ `p` แทน
+- `ProjectPopup` มี `max-h` เท่ากับความสูงจอ กล่องที่ซ้อนกันเป็น flex column + `min-h-0`
+  เพื่อให้ส่วนรายละเอียดเป็นตัวที่หดลงบนจอเตี้ย ส่วน `.title` ต้องมี `self-start` ไม่งั้นแถบหัวข้อจะยืดเต็มความกว้าง
+- การ์ดใน Projects: ใต้ `lg` แต่ละการ์ดกว้างเท่าแถว (`max-lg:w-full max-lg:shrink-0`) และปุ่มขึ้นบรรทัดใหม่ได้ (`max-lg:flex-wrap`, ปุ่มเป็น `flex-1`)
+  ใช้ `max-lg:` เพื่อไม่ให้หน้าตาบน desktop เปลี่ยน
 
 ## ประวัติการเปลี่ยนแปลงหลัก (2026-12-17)
 

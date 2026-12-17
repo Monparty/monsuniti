@@ -17,6 +17,23 @@ body {
     font-size-adjust: cap-height from-font;
 }
 
+/*
+ * In the pixel font a long word like "maintainability." is 256px wide, which is
+ * wider than the text area on a phone and pushes the layout off the screen.
+ * Let such words break instead, with a hyphen on small screens.
+ */
+p,
+li {
+    overflow-wrap: anywhere;
+}
+
+@media (width < 48rem) {
+    p,
+    li {
+        hyphens: auto;
+    }
+}
+
 a {
     text-decoration: none !important;
 }
