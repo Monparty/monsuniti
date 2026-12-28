@@ -13,6 +13,7 @@ export default function WorkExperience({ lang }) {
                         <h3 className="title">{job.company}</h3>
                         <div className="mb-4 pl-2">
                             <p className="mb-2!">{job.position[lang]}</p>
+                            <p className="text-xs mb-2!">Tech: {job.tech}</p>
                             <p className="nes-text is-primary text-xs mb-2!">{job.period[lang]}</p>
                         </div>
                         <BulletList items={job.details.map((detail) => detail[lang])} />

@@ -23,6 +23,8 @@ export default function Contact({ lang }) {
         showCopiedBalloon();
     };
 
+    const formatContact = contact.socials.filter((item) => item.icon !== "website");
+
     return (
         <section ref={container} className="nes-container with-title">
             <h2 className="title">{contact.title[lang]}</h2>
@@ -38,17 +40,19 @@ export default function Contact({ lang }) {
                         {contact.copied[lang]}
                     </p>
                 </div>
-                {contact.socials.map((social) => (
-                    <a
-                        key={social.icon}
-                        href={social.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={social.label}
-                    >
-                        <i className={`${social.icon} ${iconClass}`}></i>
-                    </a>
-                ))}
+                {formatContact.map((social) => {
+                    return (
+                        <a
+                            key={social.icon}
+                            href={social.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={social.label}
+                        >
+                            <i className={`${social.icon} ${iconClass}`}></i>
+                        </a>
+                    );
+                })}
             </div>
             <p className="indent-10 leading-7">{contact.message[lang]}</p>
         </section>

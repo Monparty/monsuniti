@@ -28,16 +28,19 @@
             "en": "Suniti Sukontaprapun in 8-bit style",
             "th": "สุนิติ สุคนธประพันธ์ ในสไตล์ภาพ 8-bit"
         },
-        "cvFile": "/documents/Suniti-Sukontaprapun-Resume-Eng.pdf",
+        "cvFile": "/documents/Suniti-Sukontaprapun-Resume.pdf",
         "cvButton": { "en": "Download my CV", "th": "ดาวน์โหลด CV" }
     },
 
     "about": {
         "title": { "en": "ABOUT ME", "th": "แนะนำตัว" },
-        "heading": { "en": "I am a Full-Stack Developer", "th": "Full-Stack Developer" },
+        "heading": {
+            "en": "Full-Stack Developer, Frontend-focused",
+            "th": "Full-Stack Developer เน้นงาน Frontend"
+        },
         "text": {
-            "en": "Full-Stack Developer with 3+ years of experience in developing scalable Web Applications, specializing in both Frontend and Backend development. Proficient in React, Next.js, Node.js, PHP, Laravel, and .NET (C#), with experience in RESTful API development, Database Management, and Performance Optimization. Skilled in building responsive, user-friendly applications and leveraging AI Tools to streamline development workflows and deliver efficient, business-driven solutions.",
-            "th": "Full-Stack Developer ประสบการณ์กว่า 3 ปีในการพัฒนา Web Application ที่รองรับการขยายตัว เชี่ยวชาญทั้งงาน Frontend และ Backend ใช้งาน React, Next.js, Node.js, PHP, Laravel และ .NET (C#) ได้คล่อง มีประสบการณ์พัฒนา RESTful API จัดการฐานข้อมูล และปรับปรุงประสิทธิภาพระบบ ถนัดสร้างแอปพลิเคชันแบบ Responsive ที่ใช้งานง่าย และนำเครื่องมือ AI มาช่วยให้การพัฒนาเร็วขึ้น เพื่อส่งมอบงานที่มีประสิทธิภาพและตอบโจทย์ธุรกิจ"
+            "en": "Frontend-focused developer with 3+ years of experience building web applications for government, healthcare, and finance. My UI/UX design background helps me turn user requirements into clear, responsive interfaces, and I also build the APIs behind them and handle releases. I have guided 2–3 interns.",
+            "th": "นักพัฒนาที่เน้นงาน Frontend มีประสบการณ์กว่า 3 ปีในการพัฒนา Web Application ให้หน่วยงานรัฐ โรงพยาบาล และธุรกิจการเงิน มีพื้นฐานด้านการออกแบบ UI/UX จึงเปลี่ยนความต้องการของผู้ใช้ให้เป็นหน้าจอที่ใช้ง่ายและรองรับทุกอุปกรณ์ได้ รวมถึงพัฒนา API เบื้องหลังและดูแลการ release และเคยดูแลนักศึกษาฝึกงาน 2–3 คน"
         }
     },
 
@@ -78,16 +81,16 @@
                 "value": { "en": "Bachelor", "th": "ปริญญาตรี" }
             },
             {
-                "label": { "en": "Group", "th": "คณะ" },
+                "label": { "en": "Faculty", "th": "คณะ" },
                 "value": {
-                    "en": "Business and Information Technology",
+                    "en": "Business Administration & IT",
                     "th": "บริหารธุรกิจและเทคโนโลยีสารสนเทศ"
                 }
             },
             {
-                "label": { "en": "Branch", "th": "สาขา" },
+                "label": { "en": "Major", "th": "สาขา" },
                 "value": {
-                    "en": "Information systems and digital innovation",
+                    "en": "Information Systems & Digital Innovation",
                     "th": "ระบบสารสนเทศและนวัตกรรมดิจิทัล"
                 }
             },
@@ -107,122 +110,85 @@
         "jobs": [
             {
                 "company": "Sense Info Tech Co., Ltd.",
-                "position": {
-                    "en": "Full-Stack Developer (Tech: React, Next.js)",
-                    "th": "Full-Stack Developer (Tech: React, Next.js)"
-                },
+                "position": { "en": "Full-Stack Developer", "th": "Full-Stack Developer" },
+                "tech": "React, Next.js, C#/.NET, SQL, Jenkins, Flutter (basic)",
                 "period": { "en": "Sep 2025 — Present", "th": "ก.ย. 2568 — ปัจจุบัน" },
                 "details": [
                     {
-                        "en": "Designed and integrated RESTful APIs for enterprise-level systems.",
-                        "th": "ออกแบบและเชื่อมต่อ RESTful API สำหรับระบบระดับองค์กร"
+                        "en": "Develop systems for a government waterworks agency, progressing from frontend work to full-stack responsibility.",
+                        "th": "พัฒนาระบบให้หน่วยงานประปาของรัฐ โดยเริ่มจากงาน Frontend จนรับผิดชอบงานแบบ Full-Stack"
                     },
                     {
-                        "en": "Managed complex forms using React Hook Form and Yup validation.",
-                        "th": "จัดการฟอร์มที่ซับซ้อนด้วย React Hook Form และตรวจสอบข้อมูลด้วย Yup"
+                        "en": "Build complex forms with React Hook Form and Yup validation.",
+                        "th": "สร้างฟอร์มที่ซับซ้อนด้วย React Hook Form และตรวจสอบข้อมูลด้วย Yup"
                     },
                     {
-                        "en": "Refactored codebase to reduce technical debt and improve maintainability.",
-                        "th": "Refactor โค้ดเพื่อลด technical debt และให้ดูแลต่อได้ง่ายขึ้น"
+                        "en": "Build C#/.NET APIs that integrate with SQL stored procedures.",
+                        "th": "พัฒนา API ด้วย C#/.NET ที่ทำงานร่วมกับ SQL stored procedure"
                     },
                     {
-                        "en": "Collaborated on requirement analysis and sprint planning with the team.",
-                        "th": "ร่วมวิเคราะห์ requirement และวางแผน sprint กับทีม"
+                        "en": "Handle releases through Jenkins CI/CD and resolve production issues.",
+                        "th": "ดูแลการ release ผ่าน Jenkins CI/CD และแก้ปัญหาบน production"
                     },
                     {
-                        "en": "Debugged and resolved production issues to ensure system stability.",
-                        "th": "ตรวจหาและแก้ปัญหาบน production เพื่อให้ระบบเสถียร"
-                    },
-                    {
-                        "en": "Managed deployment and release cycles.",
-                        "th": "ดูแลการ deploy และรอบการ release"
+                        "en": "Contribute small features and fixes to the Flutter mobile app.",
+                        "th": "ช่วยเพิ่มฟีเจอร์เล็ก ๆ และแก้บั๊กในแอปมือถือ Flutter"
                     }
                 ]
             },
             {
                 "company": "One Digital Network Co., Ltd.",
-                "position": {
-                    "en": "Developer — checkraka.com (Tech: PHP, Laravel)",
-                    "th": "Developer — checkraka.com (Tech: PHP, Laravel)"
-                },
+                "position": { "en": "Web Developer — checkraka.com", "th": "Web Developer — checkraka.com" },
+                "tech": "PHP, Laravel",
                 "period": { "en": "Mar 2025 — Aug 2025", "th": "มี.ค. 2568 — ส.ค. 2568" },
                 "details": [
                     {
-                        "en": "Built new features on checkraka.com using Laravel.",
-                        "th": "พัฒนาฟีเจอร์ใหม่บน checkraka.com ด้วย Laravel"
+                        "en": "Improved the website UI and built new features in Laravel.",
+                        "th": "ปรับปรุง UI ของเว็บไซต์และพัฒนาฟีเจอร์ใหม่ด้วย Laravel"
                     },
                     {
-                        "en": "Designed responsive layouts compatible with all device types.",
-                        "th": "ออกแบบเลย์เอาต์แบบ Responsive ให้ใช้งานได้ทุกอุปกรณ์"
+                        "en": "Made page layouts responsive and fixed cross-browser bugs.",
+                        "th": "ปรับเลย์เอาต์ให้รองรับทุกขนาดหน้าจอและแก้บั๊กการแสดงผลข้ามเบราว์เซอร์"
                     },
                     {
-                        "en": "Fixed production bugs and conducted cross-browser compatibility testing.",
-                        "th": "แก้บั๊กบน production และทดสอบการแสดงผลข้ามเบราว์เซอร์"
-                    },
-                    {
-                        "en": "Refactored code to reduce complexity and improve maintainability.",
-                        "th": "Refactor โค้ดให้ซับซ้อนน้อยลงและดูแลต่อได้ง่ายขึ้น"
-                    },
-                    {
-                        "en": "Optimized on-page SEO to improve search engine rankings.",
-                        "th": "ปรับ On-page SEO เพื่อเพิ่มอันดับบนเครื่องมือค้นหา"
+                        "en": "Improved on-page SEO and refactored existing code.",
+                        "th": "ปรับ On-page SEO และ Refactor โค้ดเดิม"
                     }
                 ]
             },
             {
                 "company": "EMR Soft Co., Ltd.",
-                "position": {
-                    "en": "UI/UX Designer & Frontend Developer (Tech: HTML, CSS, JS, PHP)",
-                    "th": "UI/UX Designer & Frontend Developer (Tech: HTML, CSS, JS, PHP)"
-                },
+                "position": { "en": "Frontend Developer & UI/UX Designer", "th": "Frontend Developer & UI/UX Designer" },
+                "tech": "HTML, CSS, JavaScript, PHP, Figma",
                 "period": { "en": "Feb 2023 — Sep 2024", "th": "ก.พ. 2566 — ก.ย. 2567" },
                 "details": [
                     {
-                        "en": "Designed and developed frontend user interfaces using HTML, CSS, JS.",
-                        "th": "ออกแบบและพัฒนาหน้าจอผู้ใช้ด้วย HTML, CSS, JS"
+                        "en": "Built hospital system interfaces for doctors and nurses, including patient queue boards.",
+                        "th": "พัฒนาหน้าจอระบบโรงพยาบาลสำหรับแพทย์และพยาบาล รวมถึงจอแสดงคิวผู้ป่วย"
                     },
                     {
-                        "en": "Created prototypes and wireframes in Figma for stakeholder presentations.",
-                        "th": "ทำ Prototype และ Wireframe ใน Figma เพื่อนำเสนอผู้เกี่ยวข้อง"
+                        "en": "Gathered requirements from users and presented Figma wireframes and prototypes to stakeholders.",
+                        "th": "เก็บ requirement จากผู้ใช้ และนำเสนอ Wireframe กับ Prototype ใน Figma ให้ผู้เกี่ยวข้อง"
                     },
                     {
-                        "en": "Analyzed and gathered requirements from end users.",
-                        "th": "เก็บและวิเคราะห์ requirement จากผู้ใช้งานจริง"
-                    },
-                    {
-                        "en": "Tested cross-browser compatibility and resolved UI issues.",
-                        "th": "ทดสอบการแสดงผลข้ามเบราว์เซอร์และแก้ปัญหา UI"
-                    },
-                    {
-                        "en": "Maintained the system post-deployment and resolved usage issues.",
-                        "th": "ดูแลระบบหลังขึ้นใช้งานจริงและแก้ปัญหาการใช้งาน"
+                        "en": "Supported the system after launch and resolved user issues.",
+                        "th": "ดูแลระบบหลังเปิดใช้งานและแก้ปัญหาให้ผู้ใช้"
                     }
                 ]
             },
             {
-                "company": "EMWORK GROUP CO.,LTD.",
-                "position": { "en": "Intern (Tech: HTML, CSS)", "th": "นักศึกษาฝึกงาน (Tech: HTML, CSS)" },
+                "company": "EMWORK Group Co., Ltd.",
+                "position": { "en": "Intern", "th": "นักศึกษาฝึกงาน" },
+                "tech": "HTML, CSS, Power BI",
                 "period": { "en": "Jun 2022 — Jan 2023", "th": "มิ.ย. 2565 — ม.ค. 2566" },
                 "details": [
                     {
-                        "en": "Conducted unit/integration testing and reported bugs to developers.",
-                        "th": "ทำ Unit/Integration Testing และรายงานบั๊กให้ทีมพัฒนา"
+                        "en": "Tested software, reported bugs, and built Power BI dashboards.",
+                        "th": "ทดสอบซอฟต์แวร์ รายงานบั๊ก และสร้าง Dashboard ด้วย Power BI"
                     },
                     {
-                        "en": "Analyzed data and built reporting dashboards using Power BI.",
-                        "th": "วิเคราะห์ข้อมูลและสร้าง Dashboard รายงานด้วย Power BI"
-                    },
-                    {
-                        "en": "Delivered on-site user training for system adoption.",
-                        "th": "อบรมการใช้งานระบบให้ผู้ใช้ ณ หน้างาน"
-                    },
-                    {
-                        "en": "Edited training videos and produced user manuals.",
-                        "th": "ตัดต่อวิดีโอสอนการใช้งานและจัดทำคู่มือผู้ใช้"
-                    },
-                    {
-                        "en": "Supported documentation and general assigned tasks.",
-                        "th": "ช่วยจัดทำเอกสารและงานอื่นที่ได้รับมอบหมาย"
+                        "en": "Trained users on site and produced user manuals.",
+                        "th": "อบรมผู้ใช้ ณ หน้างานและจัดทำคู่มือการใช้งาน"
                     }
                 ]
             }
@@ -232,12 +198,12 @@
     "techStack": {
         "title": { "en": "MY TECH STACK", "th": "ทักษะและเครื่องมือ" },
         "intro": {
-            "en": "I'm no pro, but I know these languages exceptionally well, which I am currently learning. I also have extensive experience in business management as well as team-work and leadership. My creativity is what puts me a cut above everyone else at my skill level, as well as how quickly I can learn new skills on the go!",
-            "th": "ยังไม่ถึงขั้นมือโปร แต่รู้จักภาษาและเครื่องมือเหล่านี้เป็นอย่างดี และยังเรียนรู้เพิ่มอยู่เสมอ นอกจากนี้ยังมีประสบการณ์ด้านการบริหารงาน การทำงานเป็นทีม และการเป็นผู้นำ จุดเด่นคือความคิดสร้างสรรค์ และความเร็วในการเรียนรู้ทักษะใหม่ระหว่างทำงานจริง!"
+            "en": "Tools I use at work and in personal projects.",
+            "th": "เครื่องมือที่ใช้ทั้งในงานประจำและโปรเจกต์ส่วนตัว"
         },
         "groups": [
             {
-                "title": { "en": "Frontend Skills", "th": "Frontend" },
+                "title": { "en": "Frontend", "th": "Frontend" },
                 "skills": [
                     { "name": "React", "logo": "/images/reactLogo.png" },
                     { "name": "Next.js", "logo": "/images/nextLogo.png" },
@@ -255,7 +221,8 @@
                 "skills": [
                     { "name": "HTML", "logo": "/images/htmlLogo.png" },
                     { "name": "CSS", "logo": "/images/cssLogo.png" },
-                    { "name": "JS", "logo": "/images/jsLogo.png" },
+                    { "name": "JavaScript", "logo": "/images/jsLogo.png" },
+                    { "name": "TypeScript", "logo": "/images/tsLogo.png" },
                     { "name": "PHP", "logo": "/images/phpLogo.png" },
                     { "name": "SQL", "logo": "/images/sqlLogo.png" }
                 ]
@@ -267,16 +234,17 @@
                     { "name": "REST API", "logo": "/images/apiLogo.png" },
                     { "name": "Supabase", "logo": "/images/supabaseLogo.png" },
                     { "name": "Drizzle ORM", "logo": "/images/drizzleLogo.png" },
-                    { "name": "C#", "logo": "/images/csharpLogo.png" }
+                    { "name": "C#/.NET", "logo": "/images/csharpLogo.png" }
                 ]
             },
             {
                 "title": { "en": "Tools", "th": "เครื่องมือ" },
                 "skills": [
-                    { "name": "MySQL/PostgreSQL", "logo": "/images/mysqlLogo.png" },
-                    { "name": "Git", "logo": "/images/gitLogo.png" },
-                    { "name": "GitHub", "logo": "/images/githubLogo.png" },
+                    { "name": "MySQL", "logo": "/images/mysqlLogo.png" },
+                    { "name": "PostgreSQL", "logo": "/images/sqlLogo.png" },
+                    { "name": "Git/GitHub", "logo": "/images/gitLogo.png" },
                     { "name": "Docker", "logo": "/images/dockerLogo.png" },
+                    { "name": "Jenkins", "logo": "/images/jenkinsLogo.png" },
                     { "name": "Vercel", "logo": "/images/vercelLogo.png" },
                     { "name": "Figma", "logo": "/images/figmaLogo.png" },
                     { "name": "Playwright", "logo": "/images/playwrightLogo.png" }
@@ -290,8 +258,7 @@
                     { "name": "Redux", "logo": "/images/reactLogo.png" },
                     { "name": "jQuery", "logo": "/images/jqueryLogo.png" },
                     { "name": "GSAP", "logo": "/images/gsapLogo.png" },
-                    { "name": "Axios", "logo": "/images/reactLogo.png" },
-                    { "name": ".NET Framework", "logo": "/images/dotnetLogo.png" }
+                    { "name": "Axios", "logo": "/images/reactLogo.png" }
                 ]
             },
             {
@@ -315,7 +282,7 @@
             {
                 "title": "Afferprice",
                 "url": "https://afferprice.com/",
-                "tech": "Next.js, Supabase",
+                "tech": "Next.js, Supabase, Redux Toolkit, Ant Design, Tailwind CSS, Stripe",
                 "images": [
                     "/projectImages/afp1.png",
                     "/projectImages/afp2.png",
@@ -325,31 +292,23 @@
                     "/projectImages/afp6.png"
                 ],
                 "summary": {
-                    "en": "Afferprice (afferprice.com) is an online auction platform based in Thailand, specializing in high-value collectibles and luxury items.",
-                    "th": "Afferprice (afferprice.com) เป็นแพลตฟอร์มประมูลออนไลน์ในประเทศไทย เน้นสินค้าสะสมมูลค่าสูงและสินค้าหรู"
+                    "en": "An online auction platform in Thailand for high-value collectibles and luxury items.",
+                    "th": "แพลตฟอร์มประมูลออนไลน์ในประเทศไทย สำหรับสินค้าสะสมมูลค่าสูงและสินค้าหรู"
                 },
                 "features": [
                     {
-                        "en": "Main Categories: Trading cards (One Piece, Pokémon), luxury watches, Thai amulets, Art Toys (Bearbrick), and fine jewelry.",
-                        "th": "หมวดหลัก: การ์ดสะสม (One Piece, Pokémon), นาฬิกาหรู, พระเครื่อง, Art Toy (Bearbrick) และเครื่องประดับ"
+                        "en": "Built the full auction flow: listing approval, bidding, payment, delivery, disputes, and an admin dashboard.",
+                        "th": "พัฒนาขั้นตอนประมูลครบวงจร ตั้งแต่อนุมัติประกาศ เสนอราคา ชำระเงิน จัดส่ง จัดการข้อพิพาท ไปจนถึงหน้า Admin Dashboard"
                     },
                     {
-                        "en": "Real-time Auctions: Features live countdowns and an Auto-bid system.",
-                        "th": "ประมูลแบบเรียลไทม์: มีนับถอยหลังสดและระบบ Auto-bid"
+                        "en": "Added PromptPay QR payments with slip review, card payments through Stripe, and database row-level security.",
+                        "th": "เพิ่มการจ่ายเงินด้วย PromptPay QR พร้อมตรวจสลิป จ่ายด้วยบัตรผ่าน Stripe และตั้ง Row-Level Security ในฐานข้อมูล"
                     },
                     {
-                        "en": "Buyer Protection: Includes transit insurance and a 7-day return policy.",
-                        "th": "คุ้มครองผู้ซื้อ: มีประกันระหว่างขนส่งและรับคืนสินค้าภายใน 7 วัน"
-                    },
-                    {
-                        "en": "Seller Fees: 8% commission on successful sales only; complimentary product photography and listing services are provided.",
-                        "th": "ค่าธรรมเนียมผู้ขาย: คิดค่าคอมมิชชัน 8% เฉพาะเมื่อขายได้ พร้อมบริการถ่ายรูปและลงประกาศสินค้าให้ฟรี"
+                        "en": "Set up unit, database, and end-to-end tests that run in GitHub Actions.",
+                        "th": "ตั้งค่า Unit Test, Database Test และ End-to-End Test ให้รันบน GitHub Actions"
                     }
-                ],
-                "note": {
-                    "en": "Technical Note: The platform currently appears to be in its development or beta stage. The live site contains developer notes (Dev Todo List) outlining ongoing work for features like live countdowns, payment gateway integration, KYC verification, and dark mode. Current listings likely consist of mockup data for layout demonstration.",
-                    "th": "หมายเหตุทางเทคนิค: แพลตฟอร์มยังอยู่ในช่วงพัฒนาหรือเบต้า บนเว็บจริงมีบันทึกของนักพัฒนา (Dev Todo List) ระบุงานที่กำลังทำ เช่น นับถอยหลังสด เชื่อมต่อ Payment Gateway ยืนยันตัวตน KYC และโหมดมืด รายการสินค้าตอนนี้น่าจะเป็นข้อมูลจำลองเพื่อแสดงเลย์เอาต์"
-                }
+                ]
             },
             {
                 "title": "Painganwad",
@@ -412,6 +371,7 @@
         "copyEmail": { "en": "Copy email address", "th": "คัดลอกอีเมล" },
         "copied": { "en": "Copied!", "th": "คัดลอกแล้ว!" },
         "socials": [
+            { "icon": "website", "label": "Website", "href": "https://monsuniti.vercel.app/en" },
             { "icon": "github", "label": "GitHub", "href": "https://github.com/Monparty" },
             {
                 "icon": "linkedin",
@@ -422,7 +382,7 @@
             { "icon": "instagram", "label": "Instagram", "href": "https://www.instagram.com/monsuniti/" }
         ],
         "message": {
-            "en": "If you are a potential client or employer then please feel free to contact me any time! Just make sure to include your name, your companies name, and what you're interested in. Thank you!!",
+            "en": "If you are a potential client or employer then please feel free to contact me any time! Just make sure to include your name, your company's name, and what you're interested in. Thank you!!",
             "th": "หากคุณเป็นลูกค้าหรือผู้ว่าจ้างที่สนใจ ติดต่อมาได้ตลอดเลย! รบกวนแจ้งชื่อ ชื่อบริษัท และเรื่องที่สนใจมาด้วย ขอบคุณมาก!!"
         }
     }

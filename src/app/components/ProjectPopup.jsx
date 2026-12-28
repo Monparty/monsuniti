@@ -117,7 +117,6 @@ export default function ProjectPopup({ project, lang, onClose }) {
                                     className="mb-0!"
                                 />
                             )}
-                            {project.note && <p className="mt-5 pt-5 border-t-4 leading-7 mb-0!">{project.note[lang]}</p>}
                         </div>
                         <div className="flex! lg:hidden! justify-end gap-3 pt-4">
                             <ArrowButton direction="left" label={ui.scrollLeft[lang]} onClick={scrollLeft} />
@@ -146,14 +145,16 @@ export default function ProjectPopup({ project, lang, onClose }) {
                     onClick={() => setZoomedImage(null)}
                 >
                     <div className="relative">
-                        <button
-                            type="button"
-                            className="nes-btn is-error w-fit absolute top-0 right-0"
-                            onClick={() => setZoomedImage(null)}
-                            aria-label={ui.closeImage[lang]}
-                        >
-                            x
-                        </button>
+                        <div className="absolute right-0 -top-6">
+                            <button
+                                type="button"
+                                className="nes-btn is-error w-fit"
+                                onClick={() => setZoomedImage(null)}
+                                aria-label={ui.closeImage[lang]}
+                            >
+                                x
+                            </button>
+                        </div>
                         <Image
                             src={zoomedImage}
                             alt={`${project.title} ${ui.screenshot[lang]}`}
